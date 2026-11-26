@@ -1,4 +1,4 @@
-# Mediroza Hospital — Web App Pentest Writeup
+# Mediroza Hospital — Web App Pentest Readme
 
 
 **Type:** Black-box, unauthenticated web application test (lab/training environment)
