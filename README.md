@@ -1,8 +1,12 @@
 # Mediroza Hospital — Web App Pentest Writeup
 
+
 **Type:** Black-box, unauthenticated web application test (lab/training environment)
+
 **Overall Risk:** 🔴 Critical
+
 **Tools:** Browser-based recon, `wget`, manual SQL injection testing
+
 
 ## TL;DR
 
